@@ -102,7 +102,7 @@ tarballs or replacing the specs.
   file: the per-host app directory holds only `app.bundle`, and the manifest is copied
   onto the device at update time. Native boot needs both files and silently falls back
   to the shipped bundle if either is missing
-- `pear.json` `updates.minver` ↔ `pear-mobile`'s `_skipUpdate()`, which reads it from
+- `pear.json` `updates.minver` ↔ `pear-runtime-updater`'s `_readMinver()`, which reads it from
   the drive root and skips the OTA when the running version is lower. The key is
   lowercase `minver` in the code; see `agent_docs/updates.md` before touching it
 - App identity is one chain: `package.json#productName` (`HelloPear`) ↔ the

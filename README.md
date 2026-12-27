@@ -277,7 +277,7 @@ Example: native `1.0.0` can receive OTA `1.0.1`, then OTA `1.1.0`. The next nati
 
 ### How `minver` is enforced <a name="minver"></a>
 
-`pear-mobile` gives the updater a `skipUpdate` hook that reads `/pear.json` from the drive before taking an update:
+The updater reads `/pear.json` from the drive before taking an update:
 
 - running native version **>=** `minver` — the update proceeds.
 - running native version **<** `minver` — nothing is downloaded and `minver-required` is emitted with `{ minver, version }`.
