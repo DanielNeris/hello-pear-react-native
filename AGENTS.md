@@ -7,7 +7,7 @@ here replaces the **JavaScript bundle** the app boots from — native code still
 through the App Store and Play Store, so this template carries a second version gate
 (`pear.json` `updates.minver`) that the desktop templates do not need.
 
-Stack: Expo SDK 55 (React Native 0.83, React 19, TypeScript), `react-native-bare-kit`
+Stack: Expo SDK 58 (React Native 0.88, React 19, TypeScript), `react-native-bare-kit`
 (Bare worklet), `pear-mobile` (dual export: RN side starts the worklet, Bare side owns
 the updater), `pear-runtime-react-native` (Expo config plugin + Metro config only),
 `hello-pear-worker` (the worker body), `framed-stream` + `b4a` for IPC, prettier +
